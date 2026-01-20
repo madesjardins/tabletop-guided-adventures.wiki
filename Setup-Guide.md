@@ -1,8 +1,8 @@
 My current setup is quite imperfect and should get an upgrade eventually, but it works for now, so...
+I'm using a simple working desk, a Logitech Brio 4K Pro Webcam and a Wimius P61 mini projector.
 
 <img width="329" height="807" alt="363814924-049216c1-c501-40ed-a91d-d84206c778f2" src="https://github.com/user-attachments/assets/78c7174f-99c1-42ba-93b4-7a8e7b947b63" />
 
-I'm using a simple working desk, a Logitech Brio 4K Pro Webcam and a Wimius P61 mini projector.
 
 ## Table
 Not much to say about the table itself, as long as the size is adequate, sturdy, seems straight and leveled, it should be good.
