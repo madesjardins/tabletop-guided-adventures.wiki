@@ -4,5 +4,5 @@ This project aims to create an immersive tabletop gaming experience where a virt
 
 ## What you need
 
-A computer with HDMI port, a webcam with a long USB cable, a cheap HD projector with a long HDMI cable, a friend with a 3D printer and a bit of resourcefulness.
+A 36"x24" play area near a computer with HDMI port, a webcam with a long USB cable, a cheap HD projector with a long HDMI cable, a friend with a 3D printer and a bit of resourcefulness.
 
