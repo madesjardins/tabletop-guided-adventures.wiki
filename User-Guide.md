@@ -14,7 +14,15 @@ While the camera is selected, adjust the camera settings in the "Camera Settings
 Unless you have framerate issue, select YUY2 for better quality (note that some resolutions might switch automatically to MJPG).<br>
 Note that once calibrated, you will not be able to change "Resolution", "Focus" and "Zoom" parameters.<br>
 Your goal here is to get the clearest image with as less noise as possible.<br>
-You should test with a MicroQR sheet, as this is the the most important thing we track.<br>
+These are settings I usually start from:<br><br>
+<img width="776" height="399" alt="image" src="https://github.com/user-attachments/assets/ecf205c5-35f0-40c7-8f2d-a3e3825326e3" /><br><br>
+You can zoom in the viewport using the mouse wheel and middle click drag to move.<br>
+You'll be able to test the MicroQR detection later and adjust settings for best results, for now this should be okay.<br>
+### Calibration:<br>
+In the "Calibration" tab, we'll need to capture 3 pictures of a checkerboard in order to calibrate: top view, front view and side view.<br>
+For the checkerboard, you should print the one from the [google drive](https://drive.google.com/drive/folders/1DJvlq9WAmmEEuNAgDuJHA60bm_lzKuBN?usp=drive_link).
+I taped it on a glass cutting board, it's a bit heavy but it's very straight.<br><br>
+
 
 
 
