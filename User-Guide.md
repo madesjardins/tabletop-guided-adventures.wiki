@@ -16,13 +16,32 @@ Note that once calibrated, you will not be able to change "Resolution", "Focus" 
 Your goal here is to get the clearest image as possible.<br>
 Note that higher resolutions might lower your detection rate once in game, so calibrating the same camera at different resolution and test them later is a great idea.<br>
 These are the settings I usually start with:<br><br>
-<img width="776" height="399" alt="image" src="https://github.com/user-attachments/assets/ecf205c5-35f0-40c7-8f2d-a3e3825326e3" /><br><br>
+<img width="803" height="474" alt="image" src="https://github.com/user-attachments/assets/e846cc95-e273-4dbc-87c1-ce63e3aa9295" /><br><br>
 You can zoom in the viewport using the mouse wheel and middle click drag to move.<br>
 You'll be able to test the MicroQR detection later and adjust settings for best results, for now this should be okay.<br>
 ### Calibration:<br>
-In the "Calibration" tab, we'll need to capture 3 pictures of a checkerboard in order to calibrate: top view, front view and side view.<br>
-For the checkerboard, you should print the one from the [google drive](https://drive.google.com/drive/folders/1DJvlq9WAmmEEuNAgDuJHA60bm_lzKuBN?usp=drive_link).
-I taped it on a glass cutting board, it's a bit heavy but it's very straight.<br><br>
+In the "Calibration" tab, we'll need to capture 3 images of a checkerboard in order to calibrate: top view, front view and side view.<br>
+For the checkerboard, you should print the one from the [google drive](https://drive.google.com/drive/folders/1DJvlq9WAmmEEuNAgDuJHA60bm_lzKuBN?usp=drive_link).<br>
+I taped it on an old glass cutting board, it's a bit heavy but it won't bend.<br>
+If you take a different one, you'll need to change the amount of squares in it.<br><br>
+<img height="474" alt="image" src="https://github.com/user-attachments/assets/c3ae7a06-ab4c-4c15-90f7-90f47705e035" /><br><br>
+For the 3 calibration images, I suggest putting down the checkerboard on the table and taking your webcam in your hand, it's a bit easier, but you can also keep your webcam mounted and move the checkerboard in front.<br>
+For each image, try to fill the frame as much as possible and use different areas of the frame.<br>
+You can set a "Frame Capture Delay" if it helps you.<br>
+You'll only have to do this once per camera and per resolution, so it's worth doing it properly.<br>
+Once you're ready to capture the image, press the corresponding view button.<br>
+If the checkboard isn't found, a message will appear and if all is well, the button will have the image as icon. <br><br>
+<img width="335" height="401" alt="image" src="https://github.com/user-attachments/assets/b976f66e-97e4-4869-89f1-6f13c376965b" /><br><br>
+Look at the "Mean Reprojection Error", this number should be as small as possible while the checkboard covers as much as possible.<br><br>
+<img width="333" height="164" alt="image" src="https://github.com/user-attachments/assets/49d83736-85f7-4a4d-8d68-436455cd64e5" /><br><br>
+Try to "Uncalibrate", recapture a view and recalibrate.<br>
+Here are the values I got for different resolutions with a few tries, nothing crazy:
+* 1920x1080: 0.00838
+* 2560x1440: 0.01294
+* 3840x2160: 0.03110
+
+Whenever you have a good calibration, don't hesitate to save by pressing the "Save" button in the top left "Cameras" tab.
+
 
 
 
