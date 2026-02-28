@@ -9,7 +9,7 @@ To add a camera, simply select the "Cameras" tab and press "Add".<br><br>
 In the "Add Camera" dialog, select your camera and give it a recognizable name, then press continue.<br><br>
 <img width="502" height="190" alt="image" src="https://github.com/user-attachments/assets/f26fa0fe-a8ab-4384-927f-d58ab2f4f0a9" /><br><br>
 The viewport in the middle shows the selected cameras (split screen when multiple cameras are selected).<br>
-### Adjust camera settings:<br>
+### Adjust camera settings<br>
 While the camera is selected, adjust the camera settings in the "Camera Settings" tab of the left side widget.<br>
 Unless you have framerate issue, select YUY2 for better quality (note that some resolutions might switch automatically to MJPG).<br>
 Note that once calibrated, you will not be able to change "Resolution", "Focus" and "Zoom" parameters.<br>
@@ -19,7 +19,7 @@ These are the settings I usually start with:<br><br>
 <img width="803" height="474" alt="image" src="https://github.com/user-attachments/assets/e846cc95-e273-4dbc-87c1-ce63e3aa9295" /><br><br>
 You can zoom in the viewport using the mouse wheel and middle click drag to move.<br>
 You'll be able to test the MicroQR detection later and adjust settings for best results, for now this should be okay.<br>
-### Calibration:<br>
+### Calibration<br>
 In the "Calibration" tab, we'll need to capture 3 images of a checkerboard in order to calibrate: top view, front view and side view.<br>
 For the checkerboard, you should print the one from the [google drive](https://drive.google.com/drive/folders/1DJvlq9WAmmEEuNAgDuJHA60bm_lzKuBN?usp=drive_link).<br>
 I taped it on an old glass cutting board, it's a bit heavy but it won't bend.<br>
@@ -40,7 +40,44 @@ Here are the values I got for different resolutions with a few tries, nothing cr
 * 2560x1440: 0.01294
 * 3840x2160: 0.03110
 
-Whenever you have a good calibration, don't hesitate to save by pressing the "Save" button in the top left "Cameras" tab.
+Whenever you have a good calibration, don't hesitate to save by pressing the "Save" button in the top left "Cameras" tab.<br>
+When saving, make sure to use a meaningful name like: {CameraName}_{Resolution}.
+When your camera is calibrated, the image will be automatically undistorted.<br>
+You can load a camera by using the "Load" button in the top left "Cameras" tab.
+
+#  Projector
+### Add a projector
+To add a projector, select the "Projectors" tab in the top left corner and press "Add".<br>
+The only parameter that exist for a projector, besides its name, is its resolution.<br><br>
+<img width="358" height="296" alt="image" src="https://github.com/user-attachments/assets/0a547d7c-ef3d-44b7-ab78-eb38920e4678" /><br>
+<img width="207" height="138" alt="image" src="https://github.com/user-attachments/assets/c248a2be-e07d-4a3c-b2d1-c953dae4cb75" /><br><br>
+Each projector has an associated window and don't need to be selected. <br><br>
+<img width="642" height="392" alt="image" src="https://github.com/user-attachments/assets/e3810c72-e93e-4ff8-b8c3-22db3cc5d97e" /><br><br>
+Turn your projector on and in your _Window > System > Display_ settings:
+* Make sure the display matches its resolution
+* Use the "Extend desktop to this display"
+* Move the display somewhere logical, like beyond your leftmost or rightmost display.
+
+<img width="858" height="301" alt="image" src="https://github.com/user-attachments/assets/2631e293-c41c-4c4c-bd8d-c8b4bcdfc626" /><br><br>
+Now move the projector window to the display screen space, you should see it appear both on your table and in the viewport through the camera.<br><br>
+<img height="480" alt="image" src="https://github.com/user-attachments/assets/bff421b7-e705-4558-bcfe-8f67ab9dab42" /><br><br>
+With the projector window still in focus, press the **F** key to make it full screen.<br>
+There's a border along the edges, verify the your play area fits inside.<br>
+The most convenient play area I found was a 34" x 22" zone, because you can use a common 36" x 24" mat with 1" grid to calibrate it.<br><br>
+<img height="480" alt="image" src="https://github.com/user-attachments/assets/09fe21a8-36f1-43c4-af7e-d0fdf06e30c9" /><br>
+
+# Zone
+A zone is an area which a game uses to analyze (camera) and/or display (projector).<br>
+### Add a zone
+To add a zone, select the "Zones" tab in the top left corner, press the "Add" button and give it a name.<br><br>
+<img width="354" height="322" alt="image" src="https://github.com/user-attachments/assets/e24c289a-0705-495a-b171-d8fbe4e4063c" /><br>
+<img width="202" height="108" alt="image" src="https://github.com/user-attachments/assets/9c0381e1-6328-4720-87da-bcb789925db8" /><br><br>
+### Zone properties
+
+
+
+
+
 
 
 
