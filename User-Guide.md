@@ -124,9 +124,11 @@ Try to minimize the error globally.<br><br>
 Once you're satisfied, save your "table" zone using the "Save" button of the "Zones" tab in the top left corner of the TTGA window.<br>
 Press the "Stop Game", then _Game > Unload Game_.<br>
 Turn the lights back on.
+
 # Master Configuration
 So far, we have a calibrated camera, a projector, a calibrated zone (camera + projector) and it would be nice to package all this together.<br>
 The master configuration is a file we can save and load that contains all of that, so no need to load camera, then projector, then zone.<br>
+It will also save settings for speech recognition, narrator and refresh rates.<br>
 But before doing this, let's make sure the camera settings are tweaked to work with MicroQR detection.
 ### MicroQR detection test 
 _Game > Load Game..._, but this time select "QR Detection".<br><br>
@@ -155,8 +157,16 @@ For example: "winter guard riffle corps" and "when the guard riffle core" have a
 You can test different models with a set of strings for similarity by executing `python tests\test_speech_recognition_integration.py`<br><br>
 <img height="480" alt="image" src="https://github.com/user-attachments/assets/4fa2df53-5637-4e38-bf51-0d635450ab41" />
 
-
 ### Narrator
+The narrator is the voice of TTGA, lucky for you, you can choose that voice.<br>
+Piper is a fast, local and private neural text-to-speech system.<br>
+You can download voices and use them for your narrator.<br>
+In the "Narrator" tab, select a voice model.<br>
+At the moment, you cannot select a different output device than the one currently set in windows.<br>
+You can test the voice by pressing the "Test" button next to the "Voice" volume.<br><br>
+<img width="1021" height="281" alt="image" src="https://github.com/user-attachments/assets/319e7596-618b-4c02-85f2-3de2ded4c7de" /><br><br>
+There are 3 channels in TTGA and you can control the volume of each one: voice, effect, music.<br>
+
 ### Refresh Rates
 ### Saving the Master Configuration
 
