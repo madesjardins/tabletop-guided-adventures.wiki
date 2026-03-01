@@ -138,6 +138,24 @@ If you put some MicroQR code in the zone, you should see a green circle around i
 If you have some issues detecting in certain regions, try to play with "Brightness", "Contrast" and "Sharpness".<br>
 
 ### Speech Recognition
+Speech recognition is also a big part of TTGA and for that, we are using Vosk which is free and has offline models.<br>
+We want a model that is fast and good enough for what we need it to understand.<br>
+The 2 models I'm using right now are:
+* vosk-model-small-en-us-0.15 (faster)
+* vosk-model-en-us-0.22-lgraph (more accurate)
+
+Simply select which audio input device you want to use and say something.<br>
+The "Partial" text is real time, while "Final" is a little bit more refined once you stop talking.<br>
+TTGA uses the "Final" text as event.<br><br>
+<img width="677" height="187" alt="image" src="https://github.com/user-attachments/assets/e21be45d-274a-4382-9425-541d586adde8" /><br><br>
+
+Because there will be words in games that don't exist in the English vocabulary, TTGA will often have a list of phonetically similar words or groups of words that it will compare to.<br>
+The "Similarity Threshold" ranges from 0.0 (completely different) to 1.0 (identical) and is the minimum distance 2 words or groups of words must at least have to be considered similar.<br>
+For example: "winter guard riffle corps" and "when the guard riffle core" have a similarity of 0.7689.<br>
+You can test different models with a set of strings for similarity by executing `python tests\test_speech_recognition_integration.py`<br><br>
+<img height="480" alt="image" src="https://github.com/user-attachments/assets/4fa2df53-5637-4e38-bf51-0d635450ab41" />
+
+
 ### Narrator
 ### Refresh Rates
 ### Saving the Master Configuration
