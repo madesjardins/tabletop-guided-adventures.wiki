@@ -73,6 +73,31 @@ To add a zone, select the "Zones" tab in the top left corner, press the "Add" bu
 <img width="354" height="322" alt="image" src="https://github.com/user-attachments/assets/e24c289a-0705-495a-b171-d8fbe4e4063c" /><br>
 <img width="202" height="108" alt="image" src="https://github.com/user-attachments/assets/9c0381e1-6328-4720-87da-bcb789925db8" /><br><br>
 ### Zone properties
+When you select a zone, its zone properties will be shown in the "Zone Settings" tab at the top of the ttga window.<br><br>
+<img width="846" height="306" alt="image" src="https://github.com/user-attachments/assets/c570d889-80a9-49d3-b3e5-101ca8cec5c2" /><br><br>
+A zone is a rectangular in-game area defined by its real world dimensions and resolution.<br>
+When choosing the amount of pixels per unit, try to match your projector's resolution.<br>
+For example, projector height is 720px and zone height is 22in, so I should put around 720px/22in = 33px/in.<br>
+
+### Zone calibration
+Calibrating a zone, consists of calculating the mapping between game coordinates and camera/projector coordinates.<br>
+Not all zones require both camera and projector mapping, but this "Table" zone should.<br>
+Check "Enable camera mapping" and "Enable projector mapping".<br>
+If you have more than one camera or projector, make sure to select the desired one in the corresponding mapping box.<br><br>
+<img height="480" alt="image" src="https://github.com/user-attachments/assets/d5473b5e-957a-48cc-9d51-0ea596db143b" /><br><br>
+Once the mappings are enabled, you'll see the rectangles with colored corners appear in the viewport (projector through camera).<br>
+First, place all four camera mapping corners on the mat intersection (first inside intersections)<br>
+The four corners in order are:
+1. P0 ~ Top-Left ~ Cyan
+2. P1 ~ Top-Right ~ Magenta
+3. P2 ~ Bottom-Right ~ Yellow
+4. P3 ~ Bottom-Left ~ White
+
+
+
+
+
+
 
 
 
