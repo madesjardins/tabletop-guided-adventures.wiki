@@ -158,17 +158,22 @@ You can test different models with a set of strings for similarity by executing 
 <img height="480" alt="image" src="https://github.com/user-attachments/assets/4fa2df53-5637-4e38-bf51-0d635450ab41" />
 
 ### Narrator
-The narrator is the voice of TTGA, lucky for you, you can choose that voice.<br>
+The narrator is the voice of TTGA you can choose that voice.<br>
 Piper is a fast, local and private neural text-to-speech system.<br>
 You can download voices and use them for your narrator.<br>
 In the "Narrator" tab, select a voice model.<br>
-At the moment, you cannot select a different output device than the one currently set in windows.<br>
 You can test the voice by pressing the "Test" button next to the "Voice" volume.<br><br>
 <img width="1021" height="281" alt="image" src="https://github.com/user-attachments/assets/319e7596-618b-4c02-85f2-3de2ded4c7de" /><br><br>
+At the moment, you cannot select a different output device than the one currently set in windows.<br>
 There are 3 channels in TTGA and you can control the volume of each one: voice, effect, music.<br>
 
 ### Refresh Rates
+In the "Advanced" tab, you can set the viewports, projectors and MicroQR detection refresh rates.<br>
+Tweak those for a smoother experience.
+
 ### Saving the Master Configuration
+Finally, to save all these settings, go to _File > Save Master Configuration_ and give it a meaningful filename.<br>
+Next time you open TTGA, you can load this configuration and load your game right away.
 
 
 
