@@ -63,8 +63,10 @@ Now move the projector window to the display screen space, you should see it app
 <img height="480" alt="image" src="https://github.com/user-attachments/assets/bff421b7-e705-4558-bcfe-8f67ab9dab42" /><br><br>
 With the projector window still in focus, press the **F** key to make it full screen.<br>
 There's a border along the edges, verify the your play area fits inside.<br>
+At this point, you can adjust the focus on the physical projector to make sure it's properly setup. <br>
 The most convenient play area I found was a 34" x 22" zone, because you can use a common 36" x 24" mat with 1" grid to calibrate it.<br><br>
-<img height="480" alt="image" src="https://github.com/user-attachments/assets/09fe21a8-36f1-43c4-af7e-d0fdf06e30c9" /><br>
+<img height="480" alt="image" src="https://github.com/user-attachments/assets/09fe21a8-36f1-43c4-af7e-d0fdf06e30c9" /><br><br>
+Save your projector.
 
 # Zone
 A zone is an area which a game uses to analyze (camera) and/or display (projector).<br>
@@ -86,12 +88,69 @@ Check "Enable camera mapping" and "Enable projector mapping".<br>
 If you have more than one camera or projector, make sure to select the desired one in the corresponding mapping box.<br><br>
 <img height="480" alt="image" src="https://github.com/user-attachments/assets/d5473b5e-957a-48cc-9d51-0ea596db143b" /><br><br>
 Once the mappings are enabled, you'll see the rectangles with colored corners appear in the viewport (projector through camera).<br>
-First, place all four camera mapping corners on the mat intersection (first inside intersections)<br>
+First, click and drag all four camera mapping corners on the mat intersection (first inside intersections) to make the rectangle 34" x 22".<br>
 The four corners in order are:
 1. P0 ~ Top-Left ~ Cyan
 2. P1 ~ Top-Right ~ Magenta
 3. P2 ~ Bottom-Right ~ Yellow
 4. P3 ~ Bottom-Left ~ White
+
+The trick is to zoom using the mouse wheel, click drag the corners as best you can, then use the mouse wheel on the spin boxes (numbers) for refinement.<br>
+Try to place the rectangle edges in the middle of the mat's lines.<br><br>
+<img width="468" height="457" alt="image" src="https://github.com/user-attachments/assets/ec2f4928-2e8f-421a-8b98-bbc136deb826" /><br><br>
+Next, quickly place all projector's corners on top of their equivalent camera corners.<br>
+You should see the projector corner circles and your mouse cursor through the camera in the viewport.<br><br>
+<img height="457" alt="image" src="https://github.com/user-attachments/assets/a5c82862-d5d0-4a83-85cc-37865d89a59a" /><br><br>
+You can temporarily bring the saturation back to normal to see the colors better.<br>
+There's no need to try to be perfect at this point, we'll use a test game to refine the projector mapping coordinates.<br>
+Press the "Calibrate" button in the top right corner of the "Zone Settings" tab.<br>
+Let's start the "Calibration Precision" test game by selecting the "Game" menu at the top and clicking on "Load Game..."<br><br>
+<img width="251" height="132" alt="image" src="https://github.com/user-attachments/assets/bf0866c9-a7eb-4181-909d-a69649127b3c" /><br>
+<img width="510" height="183" alt="image" src="https://github.com/user-attachments/assets/6f9128e4-fce0-4b0f-870b-6eb0c72de823" /><br><br>
+First thing we have to do when loading a game, is to select the zones that will be used in the "Zones" tab.<br>
+In this case, we'll link the "Play Area" of the game to "Table" and press the "Validate Zone Mapping" button at the bottom.<br><br>
+<img height="480" alt="image" src="https://github.com/user-attachments/assets/c05147f1-5927-40da-b42e-6e30f601dede" /><br><br>
+Go back to the "Main" to of the game, press "Start Game", close all the lights in the room and put the gain of the camera to its maximum.<br>
+Alternatively, you can flip the mat on its white side, unless you have another zone to calibrate, we don't really need the grid anymore.
+You should see something similar to this in the viewport.<br><br>
+<img height="480" alt="image" src="https://github.com/user-attachments/assets/0ffb2d6f-8fc4-4dbe-a8ec-0b747a9039b1" /><br><br>
+Camera lines appear in green and projector lines in white.<br>
+The goal is to get the white lines inside the green line as much as possible by changing the projector mapping coordinates values.<br>
+This test game is special, because it allows you to change the projector mapping coordinates even though the corners are locked.<br>
+Each time to change a point value, it recalibrates the mapping.<br>
+I like to try to make the corners good, then the mid points and center.<br>
+Try to minimize the error globally.<br><br>
+<img height="480" alt="image" src="https://github.com/user-attachments/assets/537e039c-2a9c-4222-9d87-e69e3260ba24" /><br><br>
+Once you're satisfied, save your "table" zone using the "Save" button of the "Zones" tab in the top left corner of the TTGA window.<br>
+Press the "Stop Game", then _Game > Unload Game_.<br>
+Turn the lights back on.
+# Master Configuration
+So far, we have a calibrated camera, a projector, a calibrated zone (camera + projector) and it would be nice to package all this together.<br>
+The master configuration is a file we can save and load that contains all of that, so no need to load camera, then projector, then zone.<br>
+But before doing this, let's make sure the camera settings are tweaked to work with MicroQR detection.
+### MicroQR detection test 
+_Game > Load Game..._, but this time select "QR Detection".<br><br>
+<img width="501" height="120" alt="image" src="https://github.com/user-attachments/assets/e017fe47-be91-40a9-bc1c-d623a791613e" /><br><br>
+Select "Table" for "Play Area" in the "Zones" tab.<br>
+In the "Main" tab, press "Start Game".<br>
+If you put some MicroQR code in the zone, you should see a green circle around it.<br><br>
+<img height="480" alt="image" src="https://github.com/user-attachments/assets/5151b5b6-08dc-4b76-815f-235438f58c85" /><br><br>
+If you have some issues detecting in certain regions, try to play with "Brightness", "Contrast" and "Sharpness".<br>
+
+### Speech Recognition
+### Narrator
+### Refresh Rates
+### Saving the Master Configuration
+
+
+
+
+
+
+
+
+
+
 
 
 
